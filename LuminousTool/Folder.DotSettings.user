@@ -1,0 +1,3 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CSoftwares_005CWork_005CUnity_005CProject_005CSR_005CAssets_005CWX_002DWASM_002DSDK_002DV2_005CEditor_005Cwx_002Deditor_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CSoftwares_005CWork_005CUnity_005CProject_005CSR_005CLibrary_005CScriptAssemblies_005CWxEditor_002Edll/@EntryIndexedValue">True</s:Boolean></wpf:ResourceDictionary>

@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props"
+            Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')"/>
+    <PropertyGroup>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <ProjectGuid>{E1AECBC1-9B30-46BB-937B-40545A6721AD}</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+        <RootNamespace>BuildTool</RootNamespace>
+        <AssemblyName>LuminousTool</AssemblyName>
+        <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+        <FileAlignment>512</FileAlignment>
+        <LangVersion>default</LangVersion>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <OutputPath>bin\Debug\</OutputPath>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <OutputPath>bin\Release\</OutputPath>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="BestHTTP">
+          <HintPath>..\..\..\..\Work\Project\SwarmReturn\Library\ScriptAssemblies\BestHTTP.dll</HintPath>
+        </Reference>
+        <Reference Include="BuiltIn">
+          <HintPath>..\ExternalLibs\BuiltIn.dll</HintPath>
+        </Reference>
+        <Reference Include="EPPlus">
+          <HintPath>..\ExternalLibs\EPPlus.dll</HintPath>
+        </Reference>
+        <Reference Include="HybridCLR.Editor">
+          <HintPath>..\ExternalLibs\HybridCLR.Editor.dll</HintPath>
+        </Reference>
+        <Reference Include="Newtonsoft.Json">
+          <HintPath>..\ExternalLibs\Newtonsoft.Json.dll</HintPath>
+        </Reference>
+        <Reference Include="Obfuz.Editor">
+          <HintPath>..\ExternalLibs\Obfuz.Editor.dll</HintPath>
+        </Reference>
+        <Reference Include="Obfuz4HybridCLR.Editor">
+          <HintPath>..\ExternalLibs\Obfuz4HybridCLR.Editor.dll</HintPath>
+        </Reference>
+        <Reference Include="System" />
+        <Reference Include="System.IO.Compression.FileSystem" />
+        <Reference Include="Unity.AddressableImporter.Editor">
+          <HintPath>..\..\..\..\Work\Project\SwarmReturn\Library\ScriptAssemblies\Unity.AddressableImporter.Editor.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Addressables">
+          <HintPath>..\..\..\..\Work\Project\SwarmReturn\Library\ScriptAssemblies\Unity.Addressables.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.Addressables.Editor">
+          <HintPath>..\..\..\..\Work\Project\SwarmReturn\Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
+        </Reference>
+        <Reference Include="Unity.ResourceManager">
+          <HintPath>..\..\..\..\Work\Project\SwarmReturn\Library\ScriptAssemblies\Unity.ResourceManager.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEditor">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEditor.CoreModule">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEditor.iOS.Extensions.Xcode">
+          <HintPath>D:\Work\Unity\Editor\2021.3.31f1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Xcode.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.IMGUIModule">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.TextRenderingModule">
+          <HintPath>..\..\..\..\Work\Unity\Editor\2021.3.31f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath>
+        </Reference>
+        <Reference Include="Wx">
+          <HintPath>..\ExternalLibs\Wx.dll</HintPath>
+        </Reference>
+        <Reference Include="wx-editor">
+          <HintPath>..\ExternalLibs\wx-editor.dll</HintPath>
+        </Reference>
+        <Reference Include="WxEditor">
+          <HintPath>..\ExternalLibs\WxEditor.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="BuildTool\BuildTool.AfterBuild.cs" />
+        <Compile Include="BuildTool\BuildTool.Build.cs" />
+        <Compile Include="BuildTool\BuildTool.BuildAsGroup.cs" />
+        <Compile Include="BuildTool\BuildTool.BuildBundles.cs" />
+        <Compile Include="BuildTool\BuildTool.BuildEnvironment.cs" />
+        <Compile Include="BuildTool\BuildTool.BuildScripts.cs" />
+        <Compile Include="BuildTool\BuildTool.Const.cs" />
+        <Compile Include="BuildTool\BuildTool.Data.cs" />
+        <Compile Include="BuildWindow\BuildWindow.cs" />
+        <Compile Include="BuildWindow\BuildWindow.Enum.cs" />
+        <Compile Include="BuildWindow\BuildWindow.FullBuild.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.FeiFan_Abroad.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.FeiFan_HkTw.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.ForceUpdate.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.HotFix.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.TanYou.cs" />
+        <Compile Include="BuildWindow\BuildWindow.GUI.Wechat.cs" />
+        <Compile Include="Properties\AssemblyInfo.cs"/>
+        <Compile Include="ToolUtils\JunkCodeGenerator.cs" />
+        <Compile Include="ToolUtils\PbxExtension.cs" />
+        <Compile Include="ToolUtils\ToolUtils.cs" />
+    </ItemGroup>
+    <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+    <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+         Other similar extension points exist, see Microsoft.Common.targets.
+    <Target Name="BeforeBuild">
+    </Target>
+    <Target Name="AfterBuild">
+    </Target>
+    -->
+
+</Project>
